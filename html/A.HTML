@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+    <title>Student Resume</title>
+ 
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+ 
+        body {
+            background-color: #a8abb1;
+            color: #333;
+            line-height: 1.6;
+        }
+ 
+        header {
+            background-color: #a8abb1;
+            color: rgb(8, 1, 1);
+            text-align: center;
+            padding: 35px 20px;
+        }
+ 
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 8px;
+        }
+ 
+        header p {
+            font-size: 17px;
+        }
+ 
+        nav {
+            background-color: #5d7172;
+            text-align: center;
+            padding: 12px;
+            position: sticky;
+            top: 0;
+        }
+ 
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+ 
+        nav a:hover {
+            color: #60a5fa;
+        }
+ 
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+ 
+        section {
+            background-color: white;
+            margin-bottom: 20px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+ 
+        section h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 7px;
+        }
+ 
+        .education,
+        .project,
+        .certificate {
+            margin-bottom: 18px;
+        }
+ 
+        .education h3,
+        .project h3,
+        .certificate h3 {
+            color: #222;
+            margin-bottom: 5px;
+        }
+ 
+        ul {
+            margin-left: 25px;
+        }
+ 
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+ 
+        .skill {
+            background-color: #747988;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+ 
+        .buttons {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+ 
+        button {
+            background-color: #2c2f35e7;
+            color: rgb(255, 222, 222);
+            border: none;
+            padding: 10px 18px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+ 
+        button:hover {
+            background-color: #505a6e;
+        }
+ 
+        footer {
+            background-color: #2e3441;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 20px;
+        }
+ 
+        body.dark {
+            background-color: #616b80;
+            color: #f9fafb;
+        }
+ 
+        body.dark section {
+            background-color: #1f2937;
+        }
+ 
+        body.dark section h2 {
+            color: #60a5fa;
+        }
+ 
+        body.dark h3 {
+            color: rgb(1, 93, 180);
+        }
+ 
+        @media (max-width: 600px) {
+ 
+            header h1 {
+                font-size: 28px;
+            }
+ 
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+ 
+            .container {
+                width: 95%;
+            }
+        }
+ 
+        @media print {
+ 
+            nav,
+            .buttons {
+                display: none;
+            }
+ 
+            body {
+                background-color: white;
+            }
+ 
+            section {
+                box-shadow: none;
+            }
+        }
+    </style>
+ 
+</head>
+ 
+ 
+<body>
+ 
+    <header>
+ 
+        <h1>Aryan Faliya</h1>
+ 
+        <p>
+            Second Year Computer Science Student
+        </p>
+ 
+        <p>
+            📧 aryan.faliya25@sakec.ac.in
+            📱 +91 8928843270 |
+            📍 Mumbai, India
+        </p>
+ 
+    </header>
+ 
+    <nav>
+ 
+        <a href="#about">About</a>
+ 
+        <a href="#education">Education</a>
+ 
+        <a href="#skills">Skills</a>
+ 
+        <a href="#projects">Projects</a>
+ 
+        <a href="#certificates">Certificates</a>
+ 
+        <a href="#contact">Contact</a>
+ 
+    </nav>
+ 
+    <div class="container">
+ 
+        <div class="buttons">
+ 
+            <button onclick="toggleDarkMode()">
+                🌙 Dark Mode
+            </button>
+ 
+            <button onclick="printResume()">
+                🖨️ Print Resume
+            </button>
+ 
+        </div>
+ 
+        <section id="about">
+ 
+            <h2>About Me</h2>
+ 
+            <p>
+                I am a second-year Computer Science student with an interest
+                in web development and programming. I enjoy learning new
+                technologies and developing small projects to improve my
+                technical and problem-solving skills.
+            </p>
+ 
+        </section>
+ 
+ 
+ 
+        <section id="education">
+ 
+            <h2>Education</h2>
+ 
+ 
+            <div class="education">
+ 
+                <h3>Bachelor's Degree in Computer Science</h3>
+ 
+                <p>
+                    <strong>Shah & Anchor College, Mumbai</strong>
+                </p>
+ 
+                <p>
+                    2025 - 2029
+                </p>
+ 
+                <p>
+                    Currently in Second Year
+                </p>
+ 
+                <p>
+                    CGPA: 8.0 / 10
+                </p>
+ 
+            </div>
+ 
+ 
+            <div class="education">
+ 
+                <h3>Higher Secondary Education</h3>
+ 
+                <p>
+                    Vivekanand Junior College, Mumbai
+                </p>
+ 
+                <p>
+                    Completed: 2025
+                </p>
+ 
+            </div>
+ 
+ 
+        </section>
+ 
+        <section id="skills">
+ 
+            <h2>Technical Skills</h2>
+ 
+            <div class="skills" id="skillList">
+ 
+            </div>
+ 
+        </section>
+ 
+        <section id="projects">
+ 
+            <h2>Academic Projects</h2>
+ 
+ 
+            <div class="project">
+ 
+                <h3>1. Personal Resume Website</h3>
+ 
+                <p>
+                    Created a personal resume website using HTML, CSS and
+                    JavaScript. The website contains information about my
+                    education, skills, projects and contact details.
+                </p>
+ 
+            </div>
+ 
+ 
+            <div class="project">
+ 
+                <h3>2. To-Do List Application</h3>
+ 
+                <p>
+                    Developed a simple To-Do List application using HTML,
+                    CSS and JavaScript. Users can add and remove tasks.
+                </p>
+ 
+            </div>
+ 
+ 
+            <div class="project">
+ 
+                <h3>3. Student Management System</h3>
+ 
+                <p>
+                    Created a basic student management project for storing
+                    and displaying student information using programming
+                    concepts learned in college.
+                </p>
+ 
+            </div>
+ 
+        </section>
+ 
+ 
+        <section id="coursework">
+ 
+            <h2>Relevant Coursework</h2>
+ 
+            <ul>
+ 
+                <li>Programming in C</li>
+ 
+                <li>Object-Oriented Programming</li>
+ 
+                <li>Data Structures</li>
+ 
+                <li>Database Management Systems</li>
+ 
+                <li>Web Development</li>
+ 
+                <li>Computer Fundamentals</li>
+ 
+            </ul>
+ 
+        </section>
+ 
+ 
+        <section id="certificates">
+ 
+            <h2>Certifications</h2>
+ 
+ 
+            <div class="certificate">
+ 
+                <h3>NPTEL</h3>
+ 
+                <p>
+                    Online Certification - 2026
+                </p>
+ 
+            </div>
+ 
+ 
+            <div class="certificate">
+ 
+                <h3>INFOSYS</h3>
+ 
+                <p>
+                    Online Certification - 2025
+                </p>
+ 
+            </div>
+ 
+ 
+        </section>
+ 
+        <section id="achievements">
+ 
+            <h2>Achievements & Activities</h2>
+ 
+            <ul>
+ 
+                <li>Participated in college coding competitions.</li>
+ 
+                <li>Participated in technical workshops.</li>
+ 
+                <li>Member of the college technical/coding club.</li>
+ 
+                <li>Participated in college project exhibitions.</li>
+ 
+            </ul>
+ 
+        </section>
+ 
+        <section id="hobbies">
+ 
+            <h2>Interests</h2>
+ 
+            <ul>
+ 
+                <li>Web Development</li>
+ 
+                <li>Programming</li>
+ 
+                <li>Learning New Technologies</li>
+ 
+                <li>Problem Solving</li>
+ 
+            </ul>
+ 
+        </section>
+ 
+        <section id="contact">
+ 
+            <h2>Contact</h2>
+ 
+            <p>
+                📧 Email:
+                <a href="mailto:yourname@gmail.com">
+                    aryan.faliya25@sakec.ac.in
+                </a>
+            </p>
+ 
+            <p>
+                📱 Phone: +91 8928843270
+            </p>
+ 
+            
+ 
+          
+ 
+        </section>
+ 
+ 
+    </div>
+ 
+    <footer>
+ 
+        <p>
+            © 2026 Your Name | Student Resume
+        </p>
+ 
+    </footer>
+ 
+    <script>
+ 
+ 
+        const skills = [
+ 
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "C",
+            "Python",
+            "Java",
+            "SQL",
+            "Git & GitHub",
+            "VS Code"
+ 
+        ];
+ 
+        const skillList =
+            document.getElementById("skillList");
+ 
+ 
+        skills.forEach(function(skill) {
+ 
+            const skillElement =
+                document.createElement("span");
+ 
+            skillElement.className = "skill";
+ 
+            skillElement.textContent = skill;
+ 
+            skillList.appendChild(skillElement);
+ 
+        });
+ 
+ 
+        function toggleDarkMode() {
+ 
+            document.body.classList.toggle("dark");
+ 
+        }
+ 
+        function printResume() {
+ 
+            window.print();
+ 
+        }
+ 
+    </script>
+ 
+ 
+</body>
+ 
+</html>
+GitHub · Change is constant. GitHub keeps you ahead.
+Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.
+ 
+</body>
+</html>
